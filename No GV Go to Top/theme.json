@@ -1,0 +1,11 @@
+{
+  "name": "No GV Go to Top",
+  "author": "Leozito",
+  "version": "v1.0",
+  "target": "Snippet",
+  "manifest_version": 9,
+  "inject": {
+    "shared.css": [ "bigpicture" ]
+  },
+  "id": "5a7e8a47-fb11-446c-9989-f6eb1684f6c2"
+}
