@@ -1,0 +1,11 @@
+{
+  "name": "No Capsule Info",
+  "author": "Leozito",
+  "version": "v1.0",
+  "target": "Snippet",
+  "manifest_version": 9,
+  "inject": {
+    "shared.css": [ "bigpicture" ]
+  },
+  "id": "209f95f9-2d8a-48d5-b4c1-9b8fa09ba9fd"
+}
